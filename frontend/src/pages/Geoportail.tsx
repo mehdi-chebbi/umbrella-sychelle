@@ -778,7 +778,7 @@ export default function Geoportail() {
                   className="w-full text-left px-4 py-2.5 text-sm text-white/80 hover:bg-white/5 flex items-center gap-2.5 transition disabled:opacity-50"
                 >
                   <ImageIcon size={15} className="text-white/50" />
-                  JPEG (carte)
+                  JPEG 
                 </button>
                 <button
                   onClick={() => {
@@ -796,7 +796,7 @@ export default function Geoportail() {
                   title={!activeClipDownloadUrl ? 'Select a clipped region to download the .tif raster' : 'Download the .tif raster for the displayed area'}
                 >
                   <FileDown size={15} className={activeClipDownloadUrl ? 'text-white/50' : 'text-white/20'} />
-                  TIFF (raster)
+                  TIFF
                   {!activeClipDownloadUrl && <span className="ml-auto text-[10px] opacity-60">🔒</span>}
                 </button>
               </div>
