@@ -200,7 +200,7 @@ export default function ChatAgent() {
                   <Bot size={24} className="text-umbrella-accent" strokeWidth={1.5} />
                 </div>
                 <p className="text-sm font-medium text-umbrella-text mb-1">
-                  Bonjour ! 👋
+                  Hi there ! 👋
                 </p>
                 <p className="text-xs text-umbrella-text-light leading-relaxed">
                   Ask me about the Umbrella project, biodiversity conservation in Seychelles,
